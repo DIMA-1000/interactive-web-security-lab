@@ -1,0 +1,2 @@
+.ga-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483647;max-width:520px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:10px 12px;border:1px solid #3a4a63;border-radius:12px;background:#0d1524;color:#e8eef7;font:14px/1.4 system-ui,sans-serif}
+.ga-bar button{padding:6px 14px;border:1px solid #5c7aa8;border-radius:8px;background:#17243b;color:#fff;font:inherit;cursor:pointer}
