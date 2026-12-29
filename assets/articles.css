@@ -4,3 +4,13 @@
 .article-link:focus-visible{outline:2px solid #5dffa3;outline-offset:3px}
 .article-icon{width:24px;height:24px;flex-shrink:0;fill:currentColor}
 @media(max-width:560px){.hero-articles{gap:5px}.article-link{height:44px;font-size:13px;gap:8px}.article-icon{width:22px;height:22px}}
+@media(min-width:701px){
+.hero .hero-articles{display:flex;gap:8px;width:auto;max-width:none;margin:14px 0 8px}
+.hero .hero-articles>.article-link{flex:none;height:32px;padding:0 12px;gap:7px;font-size:13px}
+.hero .hero-articles .article-icon{width:17px;height:17px}
+.hero .hero-articles+.hero-projects{display:flex!important;flex-wrap:nowrap!important;justify-content:flex-start!important;width:auto!important;max-width:none!important}
+.hero .hero-articles+.hero-projects>a.github-projects,.hero .hero-articles+.hero-projects>a.app-projects,.hero .hero-articles+.hero-projects>a.app-store-projects{width:auto!important;flex:none!important;height:38px!important;min-height:38px!important;padding:0 13px!important;font-size:14px!important;gap:8px!important}
+.hero .hero-articles+.hero-projects .github-icon{width:20px!important;height:20px!important}
+.hero .hero-articles+.hero-projects .play-mini-badge{width:58px!important;max-width:58px!important}
+.hero .hero-articles+.hero-projects .app-store-mini-badge{width:23px;height:23px}
+}
